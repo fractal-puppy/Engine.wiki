@@ -1,5 +1,5 @@
 Based on [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html) 
-## Header Files
+# Header Files
 
 ### Define Guard
 All header files should have #define guards to prevent multiple inclusion.
@@ -27,7 +27,7 @@ For more readability we will set a standard order in header and cpp files. First
 
 #include <vector>
 ```
-## Variables
+# Variables
 
 ### Local Variables
 Place a function's variables in the narrowest scope possible, and initialize variables in the declaration.
@@ -67,7 +67,7 @@ for (int i = 0; i < 1000000; ++i) {
 ### Static and Global Variables
 Static and global variables can easily lead to hard-to-find bugs, so they are strongly discouraged.
 
-## Classes
+# Classes
 
 ### Constructors
 Avoid virtual method calls in constructors, and avoid initialization that can fail if you can't signal an error. It is possible to perform arbitrary initialization in the body of the constructor.
@@ -99,7 +99,7 @@ Minimize class public data members.
 Group similar declarations together, placing public parts earlier.
 A class definition should usually start with its functions public: section, followed by protected:, then private: and then all the class variables usign the same declaration order. Omit sections that would be empty.
 
-## Functions
+# Functions
 
 ### Short Functions
 Prefer small and focused functions. We recognize that long functions are sometimes appropriate, so no hard limit is placed on functions length. If a function exceeds about **50** lines, think about whether it can be broken up without harming the structure of the program. Even if your long function works perfectly now, someone modifying it in a few months may add new behavior.
@@ -110,7 +110,7 @@ All parameters passed by reference must be labeled const.
 void Foo(const string &in, string *out);
 ```
 
-## Other C++ Features
+# Other C++ Features
 ### Preincrement and Predecrement
 Use prefix form (++i) of the increment and decrement operators with iterators and other template objects.
 
@@ -129,7 +129,7 @@ memset(&data, 0, sizeof(Struct)); //incorrect
 ```
 ### auto
 Use auto to avoid type names that are noisy, obvious, or unimportant - cases where the type doesn't aid in clarity for the reader.
-## Naming
+# Naming
 ### File Names
 Filenames should be all UpperCamelCase.
 Example of acceptable file name:
@@ -150,9 +150,36 @@ Example of acceptable function name:
 int GetNbTables();
 ```
 ### Comments
-### TODO - FIXME
+You can use either the // or the /* */ syntax; however, // is much more common.
+Tricky or complicated code blocks should have comments before them. Example:
+```cpp
+// Divides result by two, taking into account that x
+// contains the carry from the add.
+for (int i = 0; i < result->size(); i++) {
+  x = (x << 8) + (*result)[i];
+  (*result)[i] = x >> 1;
+  x &= 1;
+}
+```
+Every non-obvious class declaration should have an accompanying comment that describes what it is for and how it should be used.
+```cpp
+// Iterates over the contents of a GargantuanTable.
+// Example:
+//    GargantuanTableIterator* iter = table->NewIterator();
+//    for (iter->Seek("foo"); !iter->done(); iter->Next()) {
+//      process(iter->key(), iter->value());
+//    }
+//    delete iter;
+class GargantuanTableIterator {
+  ...
+};
+```
+In any funciton, if there is anything tricky about how it does its job, the function definition should have an explanatory comment. For variables, in general, the actual name should be descriptive enough to give a good idea of what the variable is used for.
 
-## Formatting
+### TODO - FIXME
+Use TODO comments for code that is temporary, a short-term solution, or good-enough but not perfect.
+Use FIXME comments for code that is not as efficient as it should be or that it could even fail in some cases.
+# Formatting
 ### Line Length
 Each line of text in your code should be at most 80 characters long. If a line is over the maximum, split it in multiple lines.
 
