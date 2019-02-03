@@ -87,26 +87,48 @@ Func({42, 3.14});  // Error
 ```
 
 ### Structs vs. Classes
+Try to use structs only for passive objects that carry data, everything else make it a class. If more functionality is required, a class is more appropriate. If in doubt, make it a class.
 
 ### Inheritance
+When using inheritance, make it public. All inheritance should be public. If you want to do private inheritance, you should be including an instance of the base class as a member instead. Limit the use of protected to those member functions that might need to be accessed from subclasses. Remember setting virtual destructors when using inheritance!
 
 ### Access Control
+Minimize class public data members.
 
 ### Declaration Order
+Group similar declarations together, placing public parts earlier.
+A class definition should usually start with its functions public: section, followed by protected:, then private: and then all the class variables usign the same declaration order. Omit sections that would be empty.
 
 ## Functions
 
-### Output Parameters
 ### Short Functions
+Prefer small and focused functions. We recognize that long functions are sometimes appropriate, so no hard limit is placed on functions length. If a function exceeds about **50** lines, think about whether it can be broken up without harming the structure of the program. Even if your long function works perfectly now, someone modifying it in a few months may add new behavior.
+
 ### Reference arguments
+All parameters passed by reference must be labeled const.
+```cpp
+void Foo(const string &in, string *out);
+```
 
 ## Other C++ Features
 ### Preincrement and Predecrement
-### Exceptions
-### 0 and nullptr/NULL
-### sizeof
-### auto
+Use prefix form (++i) of the increment and decrement operators with iterators and other template objects.
 
+### Exceptions
+We do not use C++ exceptions.
+
+### 0 and nullptr/NULL
+Use **0** for integers and **0.0** for reals. For pointers (address values), use **nullptr**, as this provides type-safety.
+### sizeof
+Use sizeof(varname) when you take the size of a particular variable. sizeof(varname) will update appropriately if someone changes the variable type either now or later. You may use sizeof(type) for code unrelated to any particular variable.
+```cpp
+Struct data;
+memset(&data, 0, sizeof(data));
+
+memset(&data, 0, sizeof(Struct)); //incorrect
+```
+### auto
+Use auto to avoid type names that are noisy, obvious, or unimportant - cases where the type doesn't aid in clarity for the reader.
 ## Naming
 ### File Names
 ### Variable Names
