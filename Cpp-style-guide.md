@@ -131,12 +131,54 @@ memset(&data, 0, sizeof(Struct)); //incorrect
 Use auto to avoid type names that are noisy, obvious, or unimportant - cases where the type doesn't aid in clarity for the reader.
 ## Naming
 ### File Names
+Filenames should be all UpperCamelCase.
+Example of acceptable file name:
+```cpp
+ModuleTime.cpp
+```
 ### Variable Names
+Variable names are all lowerCamelCase.
+Example of acceptable variabe names:
+```cpp
+string tableName;
+int nbTables;
+```
 ### Function Names
+Functions should be all UpperCamelCase.
+Example of acceptable function name:
+```cpp
+int GetNbTables();
+```
 ### Comments
 ### TODO - FIXME
 
 ## Formatting
 ### Line Length
+Each line of text in your code should be at most 80 characters long. If a line is over the maximum, split it in multiple lines.
+
 ### Conditionals
-### Class Format
+Prefer no spaces inside parentheses. The if and else keywords belong on separate lines.
+```cpp
+if(condition)
+{
+  ...
+}
+else if(...)
+{
+  ...
+}
+else
+{
+  ...
+}
+```
+Braces are optional for single-statement loops.
+```cpp
+for (int i = 0; i < kSomeNumber; ++i)
+  printf("I love you\n");
+
+for (int i = 0; i < kSomeNumber; ++i) 
+{
+  printf("I take it back\n");
+}
+```
