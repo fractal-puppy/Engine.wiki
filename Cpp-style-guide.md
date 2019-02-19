@@ -64,6 +64,38 @@ for (int i = 0; i < 1000000; ++i) {
 }
 ```
 
+Pointers and references icons (* and &) should be located near the variable type.
+```cpp
+// Incorrect
+Foo *f;  
+Bar & b;
+
+// Correct
+Foo* f;  
+Bar& b;
+```
+
+Variable types convention:
+```cpp
+int i = 0;
+float f = 0.0f;
+double d = 0.0;
+const char* c = "Example";
+std::string s = "Example";
+```
+
+Variable types used from libraries should have the library anotation in order to avoid conflicts between library naming.
+
+```cpp
+// Wrong
+float3 foo = 0.0f;
+string bar = "Example";
+
+// Correct
+math::float3 foo = 0.0f;
+std::string bar = "Example";
+```
+
 ### Static and Global Variables
 Static and global variables can easily lead to hard-to-find bugs, so they are strongly discouraged.
 
