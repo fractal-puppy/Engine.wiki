@@ -6,10 +6,10 @@
 
 * First Steps: [Window Navigation](https://github.com/fractal-puppy/Engine/wiki/Window-Navigation)
 * Main Panels: 
-    * [Scene](https://github.com/fractal-puppy/Engine/wiki/Window-Navigation)
-    * [Game](https://github.com/fractal-puppy/Engine/wiki/Window-Navigation)
-    * [Hierarchy](https://github.com/fractal-puppy/Engine/wiki/Window-Navigation)
-    * [Inspector](https://github.com/fractal-puppy/Engine/wiki/Window-Navigation)
-    * [Time](https://github.com/fractal-puppy/Engine/wiki/Window-Navigation)
-    * [Log](https://github.com/fractal-puppy/Engine/wiki/Window-Navigation)
-    * [Configuration](https://github.com/fractal-puppy/Engine/wiki/Window-Navigation)
+    * [Scene](https://github.com/fractal-puppy/Engine/wiki/Scene-Panel)
+    * [Game](https://github.com/fractal-puppy/Engine/wiki/Game-Panel)
+    * [Hierarchy](https://github.com/fractal-puppy/Engine/wiki/Hierarchy-Panel)
+    * [Inspector](https://github.com/fractal-puppy/Engine/wiki/Inspector-Panel)
+    * [Time](https://github.com/fractal-puppy/Engine/wiki/Time-Panel)
+    * [Log](https://github.com/fractal-puppy/Engine/wiki/Log-Panel)
+    * [Configuration](https://github.com/fractal-puppy/Engine/wiki/Configuration-Panel)
