@@ -4,7 +4,7 @@
 ---
 ### Index
 
-### Follow the [Step by Step](https://github.com/fractal-puppy/Engine/wiki/Step-by-step-into-Fractal-Engine) guide to get any information on **how to use** the Fractal Engine
+* First Steps: [Window Navigation](https://github.com/fractal-puppy/Engine/wiki/Window-Navigation)
 ----
 ### [C++ Style Guide](https://github.com/FractalPuppy/Engine/wiki/Cpp-style-guide) for all the programmers
 ----
