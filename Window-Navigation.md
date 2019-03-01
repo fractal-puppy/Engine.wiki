@@ -1,1 +1,1 @@
-Here goes the window nagivation page
+Here goes the window navigation page
