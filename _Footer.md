@@ -1,0 +1,1 @@
+### [C++ Style Guide](https://github.com/FractalPuppy/Engine/wiki/Cpp-style-guide) for all the programmers
