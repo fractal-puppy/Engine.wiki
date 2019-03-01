@@ -14,4 +14,39 @@ Let´s learn a bit more about the main bar:
 <div align="center"><img src="https://i.imgur.com/hdVpvu5.jpg"></div>
 
 ### File
+Upon clicking on **File** a submenu will be unfolded showing the next options:
 <div align="center"><img src="https://i.imgur.com/g1FALl8.jpg"></div>
+
+* New:
+* Load Scene:
+* Add Scene:
+* Save: 
+* Save As...:
+* Exit: 
+
+### Create
+This is the standard way to add objects into the scene. **Note:** Everything created this way will be child of **World**
+<div align="center"><img src="https://i.imgur.com/nuKTPc9.jpg"></div>
+
+* Empty GameObject
+* Light: 
+    * Directional:
+    * Point:
+    * Spot:
+* Camera:
+* Sphere:
+* Cube:
+
+### New Material
+Use this button to create a new material into the **project**. Two materials **cannot share** names!
+
+### Windows
+In this submenu you are able to **hide or show** all the panels of the engine. Panels with the tick means that they are shown
+<div align="center"><img src="https://i.imgur.com/pbNU2B0.jpg"></div>
+
+### Help
+This submenu has two options, each option will open a new panel into the Engine that can be hide by clicking on the _X_
+<div align="center"><img src="https://i.imgur.com/fTuNDJx.jpg"></div>
+
+* About: Provides general info about the Engine
+* Hardware: Provides general info about your computer hardware
