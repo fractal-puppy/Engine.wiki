@@ -6,6 +6,8 @@ To generate an image in **Game**, you will need to set up one camera as **_Main 
 
 <div align="center"><img src="https://i.imgur.com/dSxFCHf.jpg" height="393" width="678"></div>
 
+If you want to edit the Game camera, you will need to do it throught the Scene Panel
+
 ----
 ### And that´s all for the Game Panel!
 
