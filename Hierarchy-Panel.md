@@ -11,6 +11,8 @@ When a gameObject is child of another gameObject, it will be shown a bit **right
 
 <div align="center"><img src="https://i.imgur.com/SudLzkP.jpg"></div>
 
+You can **drag & drop** a gameObject to set it as a child of another gameObject. If you want to set it as a parent, you need to drag it to **World**
+
 ### World
 
 World is the **main gameObject** of the scene. It is the parent of all the others gameObjects created. It cannot be **duplicated nor deleted**
