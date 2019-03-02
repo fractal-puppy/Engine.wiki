@@ -32,4 +32,7 @@ Use this option to add a **new gameObject** to the scene. If a gameObject is **s
 * Cube: Creates a gameObject with a **Mesh Renderer component** attached with the form of a Cube.
 
 ----
-That´s all for the Hierarchy Panel!
+### That´s all for the Hierarchy Panel!
+_Q: What do you get if you tape a stick of dynamite to a hedgehog?_
+
+_A: SONIC BOOM!_
