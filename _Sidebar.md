@@ -9,8 +9,8 @@
     * [Log](https://github.com/fractal-puppy/Engine/wiki/Log-Panel)
     * [Configuration](https://github.com/fractal-puppy/Engine/wiki/Configuration-Panel)
 * Scene Elements
-    * GameObjects
-    * Components
+    * [GameObjects](https://github.com/fractal-puppy/Engine/wiki/GameObject)
+    * [Components](https://github.com/fractal-puppy/Engine/wiki/Components)
 
 ----
 [C++ Style Guide](https://github.com/FractalPuppy/Engine/wiki/Cpp-style-guide)
