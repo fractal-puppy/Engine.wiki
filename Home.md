@@ -17,3 +17,8 @@
 * Scene Elements:
     * [GameObjects](https://github.com/fractal-puppy/Engine/wiki/GameObject)
     * [Components](https://github.com/fractal-puppy/Engine/wiki/Components)
+        * [Transform](https://github.com/fractal-puppy/Engine/wiki/Transform)
+        * [Mesh Renderer](https://github.com/fractal-puppy/Engine/wiki/Mesh-Renderer)
+        * [Camera](https://github.com/fractal-puppy/Engine/wiki/Camera)
+        * [Light](https://github.com/fractal-puppy/Engine/wiki/Light)
+        * [Script](https://github.com/fractal-puppy/Engine/wiki/Script)
