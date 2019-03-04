@@ -12,6 +12,10 @@
     * [GameObjects](https://github.com/fractal-puppy/Engine/wiki/GameObject)
     * [Components](https://github.com/fractal-puppy/Engine/wiki/Components)
         * Transform
+        * Mesh Renderer
+        * Camera
+        * Light
+        * Script
 
 ----
 [C++ Style Guide](https://github.com/FractalPuppy/Engine/wiki/Cpp-style-guide)
