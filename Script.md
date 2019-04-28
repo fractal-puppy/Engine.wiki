@@ -8,3 +8,7 @@ This is a first version of the scripting feature, follow these steps for setup:
 7. Remember to always compile scripts with the same configuration as the Engine.
 8. When you modify a script you need to compile it -> Ctrl + Shift + B.
 9. 😃
+
+To call functions of a script (A) from another (B):
+1. Right click on the project of the script (B) -> Add -> Reference
+2. Select the script (A)
