@@ -17,6 +17,8 @@
         * [Camera](https://github.com/fractal-puppy/Engine/wiki/Camera)
         * [Light](https://github.com/fractal-puppy/Engine/wiki/Light)
         * [Script](https://github.com/fractal-puppy/Engine/wiki/Script)
+* Tools
+    * [Resource Manager](https://github.com/fractal-puppy/Engine/wiki/Resource-Manager)
 
 ----
 [C++ Style Guide](https://github.com/FractalPuppy/Engine/wiki/Cpp-style-guide)
