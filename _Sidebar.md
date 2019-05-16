@@ -8,6 +8,7 @@
     * [Time](https://github.com/fractal-puppy/Engine/wiki/Time-Panel)
     * [Log](https://github.com/fractal-puppy/Engine/wiki/Log-Panel)
     * [Configuration](https://github.com/fractal-puppy/Engine/wiki/Configuration-Panel)
+    * [Assets](https://github.com/fractal-puppy/Engine/wiki/Assets-Panel)
 * Scene Elements
     * [GameObjects](https://github.com/fractal-puppy/Engine/wiki/GameObject)
     * [Components](https://github.com/fractal-puppy/Engine/wiki/Components)
