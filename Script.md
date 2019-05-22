@@ -10,6 +10,7 @@ This is a first version of the scripting feature, follow these steps for setup:
 9. 😃
 
 To call functions of a script (A) from another (B):
+
 First, make sure that the #include to that script can be performed: 
 Go to the script project properties -> C++ -> Additional include directories and add the path to the script.
 
