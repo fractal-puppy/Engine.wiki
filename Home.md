@@ -23,6 +23,7 @@
         * [Camera](https://github.com/fractal-puppy/Engine/wiki/Camera)
         * [Light](https://github.com/fractal-puppy/Engine/wiki/Light)
         * [Script](https://github.com/fractal-puppy/Engine/wiki/Script)
+    * [Prefabs](https://github.com/fractal-puppy/Engine/wiki/Prefabs)
 
 * Tools
     * [Resource Manager](https://github.com/fractal-puppy/Engine/wiki/Resource-Manager)
