@@ -26,3 +26,5 @@
 
 * Tools
     * [Resource Manager](https://github.com/fractal-puppy/Engine/wiki/Resource-Manager)
+
+* [External Libraries (MathGeoLib, Recast & Imgui)](https://github.com/fractal-puppy/Engine/wiki/Libraries)
